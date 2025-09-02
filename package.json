@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "start": "vite --host 0.0.0.0 --port $PORT",
-    "dev": "vite --host 0.0.0.0 --port $PORT --mode development",
+    "start": "vite",
+    "dev": "vite --mode development",
     "build": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview --host 0.0.0.0 --port $PORT"
+    "preview": "vite preview"
   },
   "dependencies": {
     "react": "^19.1.1",
